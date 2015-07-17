@@ -13,3 +13,5 @@ Chacun de ces verbes renvoie d'ailleurs au champ sémantique propre à d'autres 
 Je souligne en passant que j'ai pris comme système Smart, et non ... son système informatique. Ce système mérite-t-il son nom ? à peine: il se contente d'enregistrer des événements (et donc il permet d'en attester l'existence) et de les déclarer. Il ne fait à strictement parler rien d'autre.
 
 Il n'est pas possible de modéliser le "système informatique", celui-ci étant entièrement déterminé par les quatre pôles _axiomatiques_ du système Smart: son environnement, ses finalités, ses fonctions, son évolution.
+
+![](http://wwwv1.agora21.org/ari/images/perilhon3.gif)
