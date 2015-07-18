@@ -2,20 +2,18 @@
 
 > On définit en général un système comme un ensemble d’éléments en interaction. Ce qui conduit à deux questions délicates :
 1) il peut n’être pas clair de définir les éléments du système et cette définition peut impliquer un choix arbitraire ;
-2) inversement, si les éléments sont morphologiquement définis, on ne sait pas caractériser si un ensemble d’éléments forme un système ou non. (R. THOM)
+2) inversement, si les éléments sont morphologiquement définis, on ne sait pas caractériser si un ensemble d’éléments forme un système ou non. (René Thom)
 
+Un système, c'est
 — quelque chose (n’importe quoi, présumé identifiable)
-— qui dans quelque chose (environnement)
+— dans quelque chose (environnement)
 — pour quelque chose (finalité ou projet)
 — fait quelque chose (activité = fonctionnement) 
 — par quelque chose (structure = forme stable)
-— qui se transforme dans le temps (évolution)
+— et se transforme dans le temps (évolution)
+(reprise de Jean-Louis Le Moigne)
 
- il semble en premier lieu que
-la définition des systèmes comme « ensemble d’éléments en
-interaction » est si générale et si vague qu’on ne peut pas en tirer
-grand-chose. Ceci n’est cependant pas vrai (L. von Bertalanffy, 1968-
-1973, p. 37)
+> Il semble en premier lieu que la définition des systèmes comme « ensemble d’éléments en interaction » est si générale et si vague qu’on ne peut pas en tirer grand-chose. Ceci n’est cependant pas vrai (Ludwig von Bertalanffy)
 
 Th. Dobszhansky (1961-1966,
 p. 391) :
