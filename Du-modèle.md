@@ -8,4 +8,4 @@ Le modèle est profondément chargé d’ambiguïté, et l'opérateur d'un modè
 Le système,je le prends non dans le sens mécanique de la réunion organisée de corps solides (d'entités, le cas échéant abstraites), mais dans l'un des sens initiés par von Bertalanffy, comme **système d'actions** (organisant des complexes d'actions).
 
 Le schéma du Système Général est habituellement celui-ci:
-![](http://ns228434.ovh.net/spip/stock/systemique2.png)
+![](http://ns228434.ovh.net/spip/stock/systemique2.PNG)
