@@ -15,12 +15,6 @@ Un système, c'est
 
 > Il semble en premier lieu que la définition des systèmes comme « ensemble d’éléments en interaction » est si générale et si vague qu’on ne peut pas en tirer grand-chose. Ceci n’est cependant pas vrai (Ludwig von Bertalanffy)
 
-Th. Dobszhansky (1961-1966,
-p. 391) :
- En changeant ce qu’il connaît du monde
- l’homme change le monde qu’il connaît ;  
+> En changeant ce qu’il connaît du monde l’homme change le monde qu’il connaît. (Theodosius Dobszhansky)
 
-Entre deux processeurs monovalents (ne processant qu’un seul
-intrant en un seul extrant), il est possible de dessiner dix-huit schémas
-différents d’interrelation : la figure 5.2, empruntée à G. Klir et
-M. Valach (1965-1967, p. 40)
+Entre deux processeurs monovalents (ne processant qu’un seul intrant en un seul extrant), il est possible de dessiner dix-huit schémas différents d’interrelation (empruntée à G. Klir et M. Valach).
