@@ -21,5 +21,5 @@ Passons à l'axe vertical. Intuitivement, l'on perçoit qu'il est, dans notre ca
 
 **Les fonctions**: à ce stade c'est le plus facile. Smart reprend les fonctions des systèmes primaires présents dans l'environnement "économie-travail", en les processant de manière "différente". Les mêmes inputs; les mêmes outputs; mais un autre tube digestif.
 
-je reviens maintenant sur les (s) à environnement et finalité.
+je reviens maintenant sur les (s) à environnement et finalité. Le système est aussi d'une certaine manière une définition, partielle, de son environnement. Chaque système primaire dont Smart prend le relais en cas de défaillance a son propre environnement, ou plutôt sa propre représentation d'un environnement commun. Smart ne peut faire l'économie de "caler" la représentation qu'il se fait de son environnement sur celles des systèmes primaires dont il prend le relais. Mais rien ne l'oblige à se limiter à cela.
 
