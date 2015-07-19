@@ -5,7 +5,7 @@ Ce que j'observe de Smart, derrière le dos d'un membre encodant un Bon de Comma
 Un événement, c'est ce qui advient: par définition, il n'y a rien avant lui (sinon d'autres événements), il surgit et s'inscrit dans le réel. Les actions, les événements sont des inscriptions dans la dimension temporelle.
 
 Si je m'attache aux actions maîtres, celles sans qui le système resterait inerte, et si je m'attache à leur signification partagée entre les acteurs et le système, je peux les spécifier par quelques verbes:
-acheter, vendre, (se)(le) financer, engager [employer, salarier], s'associer, créer [des choses matérielles ou immatérielles, de la valeur].
+acheter, vendre, (se)(le) financer, engager [employer, salarier], (s')assurer, s'associer, créer [des choses matérielles ou immatérielles, de la valeur].
 
 Des verbes, de la signification ... nous sommes dans le champ sémantique: il ne nous quittera pas.
 Chacun de ces verbes renvoie d'ailleurs au champ sémantique propre à d'autres systèmes présent dans l'environnement, avec lequel Smart interagit: par exemple, le droit commercial, la fiscalité, le droit social, etc.
