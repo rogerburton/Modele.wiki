@@ -1,4 +1,6 @@
-> Une déontologie de la modélisation doit fixer des règles du jeu dans le maniement des modèles. Le passage du modèle de son constructeur à son utilisateur doit s’accompagner d’un mode d’emploi rigoureux, en particulier quant à son domaine de validité. La diffusion du modèle auprès des étudiants et du public doit s’accompagner d’un guide de lecture précis, en particulier quant à ses véritables significations et enjeux. (Bernard Walliser)
+> Une déontologie de la modélisation doit fixer des règles du jeu dans le maniement des modèles. Le passage du modèle de son constructeur à son utilisateur doit s’accompagner d’un mode d’emploi rigoureux, en particulier quant à son domaine de validité. La diffusion du modèle [...] doit s’accompagner d’un guide de lecture précis, en particulier quant à ses véritables significations et enjeux. (Bernard Walliser)
+
+Garbage In, Garbage Out
 
 > On définit en général un système comme un ensemble d’éléments en interaction. Ce qui conduit à deux questions délicates :
 1) il peut n’être pas clair de définir les éléments du système et cette définition peut impliquer un choix arbitraire ;
