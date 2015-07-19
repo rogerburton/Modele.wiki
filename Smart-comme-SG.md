@@ -10,13 +10,13 @@ La finalité n'est pas à poser comme un a priori, un transcendantal flottant da
 
 Il y a donc une boucle rétroactive entre ces deux pôles: environnement-finalité. _Du point de vue du système_, ces deux pôles s'auto-rétro-déterminent. En effet, toute spécification de l'environnement va re-déterminer la finalité et toute évolution de la finalité va re-déterminer les spécifications de l'environnement. Une seule instance va réguler cette boucle rétroactive, le facteur humain, la volonté des acteurs du système. Cette volonté, on la placera pour l'instant hors du système.
 
-Je pose que l'environnement peut être décrit comme "le monde des agents économiques" combiné "à celui du travail".
-Je pose que la finalité peut être spécifiée de la façon suivante: Smart remplace des systèmes présents dans cet environnement combiné quand ils sont défaillants au regard d'un certains nombre de valeurs, de solidarité, d'efficience, de simplicité, etc. Smart vise aussi à transformer cet environnement.
+Je pose que **l'environnement** peut être décrit comme "le monde des agents économiques" combiné "à celui du travail".
+Je pose que **la finalité** peut être spécifiée de la façon suivante: Smart remplace des systèmes présents dans cet environnement combiné quand ils sont défaillants au regard d'un certains nombre de valeurs, de solidarité, d'efficience, de simplicité, etc. Smart vise aussi à transformer cet environnement.
 
 Cette "méta" finalité est paradoxale: soit Smart devient un système auquel les autres systèmes passent le relais quand ils ne peuvent ou ne savent traiter un input donné, soit Smart contribue à leur évolution afin qu'ils finissent par faire leur job à la satisfaction des valeurs défendues par Smart ... et Smart peu à peu perd sa raison d'exister.
 
 Passons à l'axe vertical. Intuitivement, l'on perçoit qu'il est, dans notre cas, "secondaire", déterminé dans son évolution par l'axe horizontal, et dont les fonctions sont elles-même déterminées par les systèmes primaires dans son environnement (puisque Smart prend leur place quand ils défaillent).
 
-L'évolution, en bas de l'axe vertical, est donc bouclé sur la relation environnement-finalité. Elle peut également être corrélée à l'apparition dans le système de propriétés émergentes, dont la nature et l'éventuelle "masse critique" pourraient modifier significativement tant l'environnement que la finalité de Smart.
+**L'évolution**, en bas de l'axe vertical, est donc bouclé sur la relation environnement-finalité. Elle peut également être corrélée à l'apparition dans le système de propriétés émergentes, dont la nature et l'éventuelle "masse critique" pourraient modifier significativement tant l'environnement que la finalité de Smart.
 
-Les fonctions: à ce stade c'est le plus facile. Smart reprend les fonctions des systèmes primaires présents dans l'environnement "économie-travail", en les processant de manière "différente". Les mêmes inputs; les mêmes outputs; mais un autre tube digestif.
+**Les fonctions**: à ce stade c'est le plus facile. Smart reprend les fonctions des systèmes primaires présents dans l'environnement "économie-travail", en les processant de manière "différente". Les mêmes inputs; les mêmes outputs; mais un autre tube digestif.
