@@ -1,0 +1,1 @@
+Un début de modèle à partir de la facturation - interpréteur comptable.
